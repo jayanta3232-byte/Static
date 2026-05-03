@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static using Java script</title>
+</head>
+<body>
+    <h2 style="color: blue;font-family: monospace;font-size: 40px;font-weight: bolder;text-decoration: underline;font-style: italic;">Static using Java script</h2>
+    <p style="color: crimson;font-family: serif;font-weight: bolder;font-size: 35px;">This is a simple static page created using HTML and JavaScript.</p>
+    <p style="color: darkgreen;font-family: cursive;font-weight: bolder;font-size: 30px;">I learn a lot things from <code>Codingal</code></p>
+    <p style="color: darkgreen;font-family: cursive;font-weight: bolder;font-size: 30px;">I learn a lot  things from <code>Codingal</code></p>
+    <p id="hello" style="color: navy;font-family: Arial;font-weight: bolder;font-size: 25px;"></p>
+    <p id="hi" style="color: navy;font-family: Arial;font-weight: bolder;font-size: 25px;"></p>
+    <script>
+       class student{
+        constructor(name){
+            this.studentName=name;
+        }
+        static hello(){
+           return "Hello!!Kapil Sir";
+        }
+        static welcome(x){
+            return "Welcome!!" + x.studentName;
+        }
+        hi(){
+            return "Hi!!" + this.studentName;}
+        }
+    myname= new student("Kapil Sir");
+    document.getElementById("hello").innerHTML=student.hello();
+    document.getElementById("hi").innerHTML=student.welcome(myname);
+
+       document.getElementById("hi").innerHTML=myname.hi();
+    </script>
+</body>
+</html>
